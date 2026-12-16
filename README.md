@@ -1,5 +1,5 @@
 # Telegram Client — Cordova
-
+# *not finished and hard to work with*
 A hobby Telegram client built with **Apache Cordova**, originally made to run on an **iPhone 5**. It also works as a web application in a browser.
 
 This project is the **frontend/client side** of the application. The backend/server is maintained separately in another repository.
